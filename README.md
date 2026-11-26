@@ -66,6 +66,7 @@ I've been coding since 2020, and I build at the intersection of **AI/ML** and **
 | **[ScholarLink](https://www.scholarlink.it.com/)** | Aggregates scholarships, professional courses, and education aids into one platform so students can track and apply to opportunities | TypeScript |
 | **[closedai](https://github.com/kelly-leon/closedai)** | Retrieval-augmented generation (RAG) project | Python |
 | **[closedai-open](https://github.com/kelly-leon/closedai-open)** | Open-source RAG project | Python |
+| **[VisualMaths](https://www.visualmaths.world)** | Mathematics Simulation site | Python |
 
 ## 🧩 In-Progress & Private Work
 
