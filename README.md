@@ -10,7 +10,7 @@
 
 <!-- ══════════════════════ SOCIAL & STATUS BADGES ══════════════════════ -->
 <p>
-<a href="https://leonardkellyportfolio.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-0F62FE?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+<a href="https://leonardkellyportfolio.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-0F62FE?style=for-the-badge&logo=netlify&logoColor=white" alt="Portfolio" /></a>
 <a href="https://www.linkedin.com/in/amungo-leonard-928a203aa"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="https://x.com/Leon_Kelly1"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
 <a href="mailto:amungoleonald@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
@@ -97,7 +97,7 @@ As founder and CEO of **Beta Startup Builder**, I'm focused on EdTech products t
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,go,js,ts,java,postgres,nextjs,react,tailwind,css,nodejs,git,github,vercel,docker&perline=15" alt="Tech stack icons" />
+<img src="https://skillicons.dev/icons?i=python,c,go,js,ts,java,postgres,nextjs,react,tailwind,css,nodejs,git,github,vercel,docker&perline=16" alt="Tech stack icons" />
 
 <br /><br />
 
@@ -106,6 +106,7 @@ As founder and CEO of **Beta Startup Builder**, I'm focused on EdTech products t
 <td align="right" width="15%"><b>Languages</b></td>
 <td>
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+<img src="https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=white" alt="C" />
 <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" alt="Go" />
 <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
 <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
@@ -253,7 +254,7 @@ Interactive mathematics simulation platform — visualizing concepts that are ha
 
 <!-- START_SECTION:waka -->
 <!-- This section is auto-updated by the waka-readme GitHub Action -->
-<img src="https://github-readme-stats.vercel.app/api/wakatime?username=kelly-leon&theme=tokyonight&hide_border=true&border_radius=10&layout=compact&langs_count=6" alt="WakaTime Stats" />
+<img src="https://github-readme-stats.vercel.app/api/wakatime?username=d76b1065-5031-483c-bf3b-652f94880adc&theme=tokyonight&hide_border=true&border_radius=10&layout=compact&langs_count=6" alt="WakaTime Stats" />
 <!-- END_SECTION:waka -->
 
 </div>
@@ -358,7 +359,7 @@ The best way to reach me is through the links below, or directly by email.
 
 <br /><br />
 
-<a href="https://kellyleon.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-0F62FE?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+<a href="https://leonardkellyportfolio.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-0F62FE?style=for-the-badge&logo=netlify&logoColor=white" alt="Portfolio" /></a>
 <a href="https://www.linkedin.com/in/amungo-leonard-928a203aa"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="https://x.com/Leon_Kelly1"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
 <a href="mailto:amungoleonald@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
