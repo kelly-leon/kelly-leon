@@ -254,7 +254,7 @@ Interactive mathematics simulation platform — visualizing concepts that are ha
 
 <!-- START_SECTION:waka -->
 <!-- This section is auto-updated by the waka-readme GitHub Action -->
-<img src="https://github-readme-stats.vercel.app/api/wakatime?username=d76b1065-5031-483c-bf3b-652f94880adc&theme=tokyonight&hide_border=true&border_radius=10&layout=compact&langs_count=6" alt="WakaTime Stats" />
+<img src="https://github-readme-stats.vercel.app/api/wakatime?username=d76b1065-5031-483c-bf3b-652f94880adc&theme=tokyonight&hide_border=true&border_radius=10&layout=compact&langs_count=6&v=2" alt="WakaTime Stats" />
 <!-- END_SECTION:waka -->
 
 </div>
