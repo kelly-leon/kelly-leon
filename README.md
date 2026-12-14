@@ -57,7 +57,7 @@ As founder and CEO of **Beta Startup Builder**, I'm focused on EdTech products t
 - 🤝 Open to AI/ML & OSS collaborations
 
 **📫 Reach me at**
-- 🌐 [kellyleon.vercel.app](https://leonardkellyportfolio.netlify.app/)
+- 🌐 [Portfolio](https://leonardkellyportfolio.netlify.app/)
 - 📧 [amungoleonald@gmail.com](mailto:amungoleonald@gmail.com)
 
 </td>
