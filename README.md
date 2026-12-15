@@ -12,6 +12,7 @@
 <p>
 <a href="https://leonardkellyportfolio.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-0F62FE?style=for-the-badge&logo=netlify&logoColor=white" alt="Portfolio" /></a>
 <a href="https://www.linkedin.com/in/amungo-leonard-928a203aa"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://www.kaggle.com/leonkelly1"><img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle" /></a>
 <a href="https://x.com/Leon_Kelly1"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
 <a href="mailto:amungoleonald@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 <a href="https://github.com/sponsors/kelly-leon"><img src="https://img.shields.io/badge/Sponsor-EA4AAA?style=for-the-badge&logo=githubsponsors&logoColor=white" alt="Sponsor" /></a>
@@ -58,6 +59,7 @@ As founder and CEO of **Beta Startup Builder**, I'm focused on EdTech products t
 
 **📫 Reach me at**
 - 🌐 [Portfolio](https://leonardkellyportfolio.netlify.app/)
+- 📊 [Kaggle](https://www.kaggle.com/leonkelly1)
 - 📧 [amungoleonald@gmail.com](mailto:amungoleonald@gmail.com)
 
 </td>
@@ -73,7 +75,7 @@ As founder and CEO of **Beta Startup Builder**, I'm focused on EdTech products t
 <tr>
 <td align="center" width="25%">
 <img src="https://img.shields.io/badge/🤖_AI_%26_ML-0F62FE?style=for-the-badge" alt="AI ML" /><br />
-<sub>RAG systems • LLM apps<br />Python ML pipelines</sub>
+<sub>RAG systems • LLM apps<br />PyTorch • pandas • Seaborn</sub>
 </td>
 <td align="center" width="25%">
 <img src="https://img.shields.io/badge/🎓_EdTech-0A66C2?style=for-the-badge" alt="EdTech" /><br />
@@ -112,6 +114,14 @@ As founder and CEO of **Beta Startup Builder**, I'm focused on EdTech products t
 <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
 <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
 <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white" alt="SQL" />
+</td>
+</tr>
+<tr>
+<td align="right"><b>AI / ML & Data</b></td>
+<td>
+<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch" />
+<img src="https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="pandas" />
+<img src="https://img.shields.io/badge/Seaborn-4C72B0?style=flat-square&logo=python&logoColor=white" alt="Seaborn" />
 </td>
 </tr>
 <tr>
@@ -361,6 +371,7 @@ The best way to reach me is through the links below, or directly by email.
 
 <a href="https://leonardkellyportfolio.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-0F62FE?style=for-the-badge&logo=netlify&logoColor=white" alt="Portfolio" /></a>
 <a href="https://www.linkedin.com/in/amungo-leonard-928a203aa"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://www.kaggle.com/leonkelly1"><img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle" /></a>
 <a href="https://x.com/Leon_Kelly1"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
 <a href="mailto:amungoleonald@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 <a href="https://github.com/kelly-leon"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
